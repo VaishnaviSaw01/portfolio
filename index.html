@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vaishnavi Saw | Software Engineer</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Software Engineer skilled in MERN Stack, Cloud, DevOps, Testing, and Cybersecurity." />
+  <meta name="author" content="Vaishnavi Saw" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark">
+
+  <!-- ================= HERO ================= -->
+ <header class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">Vaishnavi</div>
+
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- 🌙☀️ THEME TOGGLE -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      🌙
+    </button>
+  </div>
+</header>
+
+<section id="hero" class="hero-section">
+  <div class="hero-content">
+
+    <h1 class="hero-title">
+      Hi, I’m <span class="hero-name">Vaishnavi Saw</span>
+    </h1>
+
+    <h2 class="hero-role">
+      <span id="hero-typing"></span>
+    </h2>
+
+    <p class="hero-tagline">
+      I build reliable, scalable, and secure software systems.
+    </p>
+
+    <div class="hero-actions">
+      <a href="./Resume.pdf" download class="btn primary">
+        Download Resume
+      </a>
+      <a href="#contact" class="btn secondary">
+        Contact Me
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- ================= ABOUT ================= -->
+     <section id="about" class="section about-section">
+  <h2 class="section-title">About Me</h2>
+
+  <div class="code-editor">
+    <div class="editor-header">
+      <span class="dot red"></span>
+      <span class="dot yellow"></span>
+      <span class="dot green"></span>
+      <span class="editor-title">about.js</span>
+    </div>
+
+    <pre class="editor-body">
+<code id="typing-text"></code><span class="cursor">|</span>
+
+    </pre>
+  </div>
+</section>
+
+
+ <section id="skills" class="section skills-section">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill-card" data-skill="frontend">
+      <h3>Frontend</h3>
+      <p>UI, UX & Web Interfaces</p>
+    </div>
+
+    <div class="skill-card" data-skill="backend">
+      <h3>Backend</h3>
+      <p>APIs & Server Logic</p>
+    </div>
+
+    <div class="skill-card" data-skill="cloud">
+      <h3>Cloud & DevOps</h3>
+      <p>Deployment & Scalability</p>
+    </div>
+
+    <div class="skill-card" data-skill="security">
+      <h3>Security & Testing</h3>
+      <p>Quality & Protection</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= SKILLS MODAL ================= -->
+<div class="skill-modal" id="skillModal">
+  <div class="skill-modal-content">
+    <span class="skill-close">✕</span>
+
+    <h3 id="skillTitle"></h3>
+
+    <ul id="skillList"></ul>
+
+    <h4 class="skill-project-heading">Projects</h4>
+    <ul id="projectList"></ul>
+  </div>
+</div>
+
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="projects-grid">
+
+    <!-- CHIT CHAT -->
+    <div class="project-card interactive"
+      data-title="Chit-Chat"
+      data-desc="A real-time MERN chat application supporting authentication, real-time messaging, online/offline presence, and scalable backend architecture."
+      data-tech="React, Node.js, Express, MongoDB, Socket.io, AWS, Docker"
+      data-live="#"
+      data-github="#">
+      <img src="./images/chitchat.png" />
+      <div class="project-overlay">
+        <h3>Chit-Chat</h3>
+        <p>MERN Real-Time Chat</p>
+      </div>
+    </div>
+
+    <!-- SOUL BEATS -->
+    <div class="project-card interactive"
+      data-title="Soul Beats"
+      data-desc="An AI-powered music recommendation system that analyzes user emotions and suggests songs using APIs and open-source AI tools."
+      data-tech="JavaScript, APIs, AI Tools"
+      data-live="#"
+      data-github="#">
+      <img src="./images/soulbeat.png" />
+      <div class="project-overlay">
+        <h3>Soul Beats</h3>
+        <p>AI Music Recommendation</p>
+      </div>
+    </div>
+
+    <!-- WELL SYNC -->
+    <div class="project-card interactive"
+      data-title="Well Sync (Browser Extension)"
+      data-desc="A browser extension designed to improve digital wellness by tracking usage patterns and providing productivity insights."
+      data-tech="JavaScript, Browser APIs, Extensions"
+      data-live="#"
+      data-github="#">
+      <img src="./images/wellsync.png" />
+      <div class="project-overlay">
+        <h3>Well Sync</h3>
+        <p>Browser Extension</p>
+      </div>
+    </div>
+
+    <!-- RESUME BUILDER -->
+    <div class="project-card interactive"
+      data-title="ATS-Friendly Resume Builder"
+      data-desc="A resume builder focused on ATS optimization, keyword analysis, and clean export formats to improve shortlisting chances."
+      data-tech="HTML, CSS, JavaScript, ATS Rules"
+      data-live="#"
+      data-github="#">
+      <img src="./images/resumebuilder.png" />
+      <div class="project-overlay">
+        <h3>Resume Builder</h3>
+        <p>ATS Optimized</p>
+      </div>
+    </div>
+
+    <!-- LOGBOOK -->
+    <div class="project-card interactive"
+      data-title="LogBook (Khata Pranali)"
+      data-desc="A real-world accounting system for local businesses to manage customers, transactions, balances, and printable bills."
+      data-tech="HTML, CSS, JavaScript, Flask"
+      data-live="#"
+      data-github="#">
+      <img src="./images/logbook.png" />
+      <div class="project-overlay">
+        <h3>LogBook</h3>
+        <p>Business Accounting</p>
+      </div>
+    </div>
+
+    <!-- MALWARE ANALYZER -->
+    <div class="project-card interactive"
+      data-title="Malware Analyzer"
+      data-desc="A static malware analysis tool that detects suspicious files using hash and signature-based detection without execution."
+      data-tech="Python, Cybersecurity, MD5, SHA"
+      data-live="#"
+      data-github="#">
+      <img src="./images/malwareanalyser.png" />
+      <div class="project-overlay">
+        <h3>Malware Analyzer</h3>
+        <p>Cybersecurity Tool</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="experience" class="section experience-section">
+  <h2 class="section-title">Experience</h2>
+
+  <div class="timeline">
+
+    <!-- Cipher Schools -->
+    <div class="timeline-row">
+      <div class="timeline-col left">
+        <div class="timeline-card">
+          <span class="timeline-date">June 2025 – July 2025</span>
+          <h3>Cipher Schools</h3>
+          <h4>Cybersecurity Trainee</h4>
+
+          <p>
+            Developed a static malware analyzer for safe detection of suspicious files.
+          </p>
+
+          <button class="timeline-toggle">More details</button>
+
+          <div class="timeline-extra">
+            <ul>
+              <li>Implemented MD5 & SHA hash-based detection</li>
+              <li>Used signature-based malware analysis</li>
+              <li>Focused on static analysis without execution</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-center">
+        <span class="timeline-dot"></span>
+      </div>
+
+      <div class="timeline-col right"></div>
+    </div>
+
+    <!-- Wayspire -->
+    <div class="timeline-row">
+      <div class="timeline-col left"></div>
+
+      <div class="timeline-center">
+        <span class="timeline-dot"></span>
+      </div>
+
+      <div class="timeline-col right">
+        <div class="timeline-card">
+          <span class="timeline-date">May 2024 – July 2024</span>
+          <h3>Wayspire</h3>
+          <h4>Artificial Intelligence Intern</h4>
+
+          <p>
+            Built an AI chatbot that analyzes emotions and recommends music.
+          </p>
+
+          <button class="timeline-toggle">More details</button>
+
+          <div class="timeline-extra">
+            <ul>
+              <li>Emotion detection using APIs</li>
+              <li>Song recommendation logic</li>
+              <li>No custom ML models used</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <section id="contact" class="section contact-section">
+  <div class="contact-container">
+
+    <div class="contact-info">
+  <div class="contact-info-inner">
+    <h2 class="section-title contact-title">Contact</h2>
+
+    <p class="contact-description">
+      I’m open to full-time roles, internships, and meaningful collaborations.
+I enjoy building reliable full-stack systems, clean user interfaces,
+and scalable backend solutions. If you’re working on something interesting
+or think I’d be a good fit for your team, feel free to reach out.
+
+    </p>
+
+    <p class="contact-details">
+      vaishnavisaw2005@gmail.com <br />
+      Mob no: +91 95087 08092
+    </p>
+  </div>
+</div>
+
+    <form class="contact-form" id="contactForm">
+  <div class="form-row">
+    <div>
+      <label>First name *</label>
+      <input type="text" name="first_name" required />
+    </div>
+    <div>
+      <label>Last name *</label>
+      <input type="text" name="last_name" required />
+    </div>
+  </div>
+
+  <label>Email *</label>
+  <input type="email" name="email" required />
+
+  <label>Phone</label>
+  <input type="tel" name="phone" />
+
+  <label>Message</label>
+  <textarea name="message" rows="4"></textarea>
+ <p id="formStatus" class="form-status"></p>
+  <button type="submit">Send</button>
+
+ 
+</form>
+
+
+  </div>
+
+ <div class="contact-socials">
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/vaishnavi-saw" target="_blank" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24">
+      <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM0 24V7h5v17H0zm7.5-17h4.7v2.3h.1c.65-1.2 2.25-2.5 4.6-2.5 4.9 0 5.8 3.2 5.8 7.4V24h-5v-8.3c0-2-.04-4.6-2.8-4.6-2.8 0-3.2 2.2-3.2 4.4V24h-5V7z"/>
+    </svg>
+  </a>
+
+  <!-- GitHub -->
+  <a href="https://github.com/VaishnaviSaw01" target="_blank" aria-label="GitHub">
+    <svg viewBox="0 0 24 24">
+      <path d="M12 .5C5.7.5.5 5.8.5 12.3c0 5.2 3.4 9.6 8.2 11.2.6.1.8-.3.8-.6v-2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.8 2.2 2.9 1.6.1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.5 6.4 18.5 6.7 18.5 6.7c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2v3c0 .3.2.7.8.6 4.8-1.6 8.2-6 8.2-11.2C23.5 5.8 18.3.5 12 .5z"/>
+    </svg>
+  </a>
+
+ <!-- LeetCode -->
+<a href="https://leetcode.com/u/vaishnavi_saw01/" target="_blank" aria-label="LeetCode">
+  <svg viewBox="0 0 24 24">
+    <path d="M13.483 2.5a1.25 1.25 0 011.768 0l2.249 2.25a1.25 1.25 0 010 1.767l-7.54 7.541a2.5 2.5 0 000 3.536l.406.406a2.5 2.5 0 003.536 0l7.54-7.541a1.25 1.25 0 011.768 0l2.249 2.25a1.25 1.25 0 010 1.767l-8.071 8.071a6.25 6.25 0 01-8.839 0l-.406-.406a6.25 6.25 0 010-8.839l8.071-8.071z"/>
+  </svg>
+</a>
+
+
+  <!-- Instagram -->
+  <a href="https://www.instagram.com/vaishnavi_saw01" target="_blank" aria-label="Instagram">
+    <svg viewBox="0 0 24 24">
+      <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm10 2c1.7 0 3 1.3 3 3v10c0 1.7-1.3 3-3 3H7c-1.7 0-3-1.3-3-3V7c0-1.7 1.3-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-.9a1.1 1.1 0 100 2.2 1.1 1.1 0 000-2.2z"/>
+    </svg>
+  </a>
+</div>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>© 2026 Vaishnavi Saw · Built from scratch</p>
+  </footer>
+
+ <!-- EmailJS MUST load first -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<!-- Your JS comes AFTER -->
+<script src="script.js"></script>
+
+</body>
+</html>
